@@ -17,7 +17,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "JCore",
-            path: "jbasic-ios-5.6.0.xcframework"
+            path: "jcore-ios-5.7.0.xcframework"
         ),
     ]
 )
